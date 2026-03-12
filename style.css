@@ -1,0 +1,30 @@
+.container
+{
+    background: #FBF2E9;
+}
+.user-card
+{
+    cursor: pointer;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    transition: 0.2s;
+}
+
+.user-card:hover{
+    transform: scale(1.05);
+}
+.post
+{
+     
+    padding: 15px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: 0.2s;
+}
+.post:hover{
+    transform: scale(1.05);
+}
